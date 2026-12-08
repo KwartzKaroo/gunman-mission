@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://ctc3n2c8ssk0s"]
+
+[ext_resource type="PackedScene" uid="uid://de2kobua5bp2q" path="res://scenes/guns/0_base_gun/base_gun.tscn" id="1_g6c33"]
+[ext_resource type="Script" uid="uid://cxgx7d8v8xj77" path="res://scenes/guns/1_pistol/pistol.gd" id="2_msgn7"]
+[ext_resource type="Texture2D" uid="uid://btshv1ofy8g6s" path="res://assets/sprites/guns/guns/1.png" id="2_y4l0o"]
+[ext_resource type="Script" uid="uid://bj21wgnblqkyl" path="res://scripts/gun_offset.gd" id="3_42jiq"]
+[ext_resource type="PackedScene" uid="uid://ddsu1odyfdo6i" path="res://scenes/guns/1_pistol/pistol_bullet.tscn" id="3_aqov6"]
+
+[sub_resource type="Resource" id="Resource_j15u6"]
+script = ExtResource("3_42jiq")
+offset_1 = Vector2(4, 12)
+offset_2 = Vector2(13, -3)
+offset_3 = Vector2(-1, -11)
+metadata/_custom_type_script = "uid://bj21wgnblqkyl"
+
+[node name="Pistol" unique_id=1745744104 instance=ExtResource("1_g6c33")]
+script = ExtResource("2_msgn7")
+speed = 360
+gun_offsets = SubResource("Resource_j15u6")
+bullet_scene = ExtResource("3_aqov6")
+
+[node name="Sprite" parent="." index="0" unique_id=1421655994]
+texture = ExtResource("2_y4l0o")
+
+[node name="DetectionArea" parent="." index="1" unique_id=442305672]
+visible = false
+collision_layer = 16
+collision_mask = 0
+
+[node name="MuzzleMarker" parent="." index="2" unique_id=2393582]
+position = Vector2(8, -2)
+gizmo_extents = 2.0

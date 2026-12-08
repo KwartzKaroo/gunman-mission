@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://ddsu1odyfdo6i"]
+
+[ext_resource type="PackedScene" uid="uid://ckomkaeqqkqdn" path="res://scenes/guns/0_base_gun/base_bullet.tscn" id="1_c03el"]
+[ext_resource type="Texture2D" uid="uid://g3x031gq6rsk" path="res://assets/sprites/guns/bullets/1.png" id="2_7285t"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_c03el"]
+radius = 2.0
+
+[node name="PistolBullet" unique_id=310849184 instance=ExtResource("1_c03el")]
+
+[node name="CollisionShape" parent="." index="0" unique_id=1797980388]
+shape = SubResource("CircleShape2D_c03el")
+
+[node name="Sprite" parent="." index="1" unique_id=846738455]
+texture = ExtResource("2_7285t")
+
+[node name="OnScreenNotifier" parent="." index="2" unique_id=1429746382]
+rect = Rect2(-2, -2, 4, 4)

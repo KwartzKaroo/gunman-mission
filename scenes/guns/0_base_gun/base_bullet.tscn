@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://ckomkaeqqkqdn"]
+
+[ext_resource type="Script" uid="uid://cejtgm71pga8p" path="res://scripts/bullet.gd" id="1_rbnj6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vlx58"]
+
+[node name="BaseBullet" type="Area2D" unique_id=310849184 node_paths=PackedStringArray("collision_shape", "on_screen_notifier")]
+collision_layer = 32
+script = ExtResource("1_rbnj6")
+collision_shape = NodePath("CollisionShape")
+on_screen_notifier = NodePath("OnScreenNotifier")
+metadata/_custom_type_script = "uid://cejtgm71pga8p"
+
+[node name="CollisionShape" type="CollisionShape2D" parent="." unique_id=1797980388]
+shape = SubResource("RectangleShape2D_vlx58")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=846738455]
+
+[node name="OnScreenNotifier" type="VisibleOnScreenNotifier2D" parent="." unique_id=1429746382]

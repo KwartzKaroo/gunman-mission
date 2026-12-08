@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dwgu13uo05rrs"]
+
+[ext_resource type="PackedScene" uid="uid://xb11a45h1a6o" path="res://scenes/player/player.tscn" id="1_vgais"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_plt8s"]
+
+[node name="Main" type="Node2D" unique_id=1740260099]
+
+[node name="Player" parent="." unique_id=1523391493 instance=ExtResource("1_vgais")]
+position = Vector2(184, 129)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=507146521]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=314768124]
+position = Vector2(0, 267)
+shape = SubResource("WorldBoundaryShape2D_plt8s")
