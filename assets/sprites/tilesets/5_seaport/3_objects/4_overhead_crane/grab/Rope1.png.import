@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dqewnguppgd1g"
-path="res://.godot/imported/Rope1.png-12e3292354e521506db38dee5ae7cb40.ctex"
+path="res://.godot/imported/Rope1.png-dd192609a9004ed236e1801881e005b0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/tilesets/5_seaport/3_objects/4 overhead crane/3 grab/Rope1.png"
-dest_files=["res://.godot/imported/Rope1.png-12e3292354e521506db38dee5ae7cb40.ctex"]
+source_file="res://assets/sprites/tilesets/5_seaport/3_objects/4_overhead_crane/grab/Rope1.png"
+dest_files=["res://.godot/imported/Rope1.png-dd192609a9004ed236e1801881e005b0.ctex"]
 
 [params]
 

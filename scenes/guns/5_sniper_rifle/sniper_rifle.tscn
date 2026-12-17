@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://xnjctdxgowcs"]
+
+[ext_resource type="PackedScene" uid="uid://de2kobua5bp2q" path="res://scenes/guns/0_base_gun/base_gun.tscn" id="1_abu2u"]
+[ext_resource type="PackedScene" uid="uid://vt4iklht1ak6" path="res://scenes/guns/5_sniper_rifle/sniper_round.tscn" id="2_dgldu"]
+[ext_resource type="Script" uid="uid://bd8j5wh38mhxk" path="res://scenes/guns/5_sniper_rifle/sniper_rifle.gd" id="2_eempk"]
+[ext_resource type="Texture2D" uid="uid://bopgjfragqgva" path="res://assets/sprites/guns/guns/5.png" id="2_l87ue"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_l87ue"]
+size = Vector2(40, 24)
+
+[node name="SniperRifle" unique_id=1745744104 instance=ExtResource("1_abu2u")]
+script = ExtResource("2_eempk")
+arm_type = 2
+damage = 5
+speed = 480
+fire_rate = 300
+ammo = 15
+knockback = 120
+friction = 6.0
+bullet_scene = ExtResource("2_dgldu")
+
+[node name="Sprite" parent="." index="0" unique_id=1421655994]
+texture = ExtResource("2_l87ue")
+
+[node name="DetectionArea" parent="." index="1" unique_id=442305672]
+visible = false
+
+[node name="CollisionShape" parent="DetectionArea" index="0" unique_id=2023118269]
+shape = SubResource("RectangleShape2D_l87ue")
+
+[node name="MuzzleMarker" parent="." index="2" unique_id=2393582]
+position = Vector2(21, -2)
+gizmo_extents = 5.0

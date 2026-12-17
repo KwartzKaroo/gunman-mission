@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://csll66p2o11cf"
-path="res://.godot/imported/2.png-78ede3761a52dd668ca45ca76995f359.ctex"
+path="res://.godot/imported/2.png-86c2e4315af135f79fc83574ef3c783c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/tilesets/4_green_zone/3_objects/Fence/2.png"
-dest_files=["res://.godot/imported/2.png-78ede3761a52dd668ca45ca76995f359.ctex"]
+source_file="res://assets/sprites/tilesets/4_green_zone/3_objects/fence/2.png"
+dest_files=["res://.godot/imported/2.png-86c2e4315af135f79fc83574ef3c783c.ctex"]
 
 [params]
 

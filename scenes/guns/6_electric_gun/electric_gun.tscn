@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bemc2f2dunbi"]
+
+[ext_resource type="PackedScene" uid="uid://de2kobua5bp2q" path="res://scenes/guns/0_base_gun/base_gun.tscn" id="1_ukf1m"]
+[ext_resource type="Texture2D" uid="uid://nvsco2ub5a3q" path="res://assets/sprites/guns/guns/6.png" id="2_4p453"]
+[ext_resource type="PackedScene" uid="uid://b75v1vsf4l0v4" path="res://scenes/guns/6_electric_gun/electric_bullet.tscn" id="2_csuo6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4p453"]
+size = Vector2(36, 20)
+
+[node name="ElectricGun" unique_id=1745744104 instance=ExtResource("1_ukf1m")]
+arm_type = 2
+damage = 4
+speed = 400
+fire_rate = 550
+ammo = 25
+bullet_scene = ExtResource("2_csuo6")
+
+[node name="Sprite" parent="." index="0" unique_id=1421655994]
+texture = ExtResource("2_4p453")
+
+[node name="CollisionShape" parent="DetectionArea" parent_id_path=PackedInt32Array(442305672) index="0" unique_id=2023118269]
+shape = SubResource("RectangleShape2D_4p453")

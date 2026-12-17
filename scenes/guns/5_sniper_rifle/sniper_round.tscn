@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://vt4iklht1ak6"]
+
+[ext_resource type="PackedScene" uid="uid://ckomkaeqqkqdn" path="res://scenes/guns/0_base_gun/base_bullet.tscn" id="1_mfiqg"]
+[ext_resource type="Script" uid="uid://dfew0xqiu0s3c" path="res://scenes/guns/5_sniper_rifle/sniper_round.gd" id="2_p5dr3"]
+[ext_resource type="Texture2D" uid="uid://jnmucc21o1of" path="res://assets/sprites/guns/bullets/5.png" id="2_xw32f"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xw32f"]
+size = Vector2(10, 4)
+
+[node name="SniperRound" unique_id=310849184 instance=ExtResource("1_mfiqg")]
+script = ExtResource("2_p5dr3")
+
+[node name="CollisionShape" parent="." index="0" unique_id=1797980388]
+shape = SubResource("RectangleShape2D_xw32f")
+
+[node name="Sprite" parent="." index="1" unique_id=846738455]
+texture = ExtResource("2_xw32f")
+
+[node name="OnScreenNotifier" parent="." index="2" unique_id=1429746382]
+rect = Rect2(-5, -2, 10, 4)

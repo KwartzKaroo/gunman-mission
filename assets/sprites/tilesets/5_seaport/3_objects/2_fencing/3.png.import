@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://vwohifmrhugq"
-path="res://.godot/imported/3.png-b67ccc677a731fde2ee7639be89862e3.ctex"
+path="res://.godot/imported/3.png-1b0761421491e49feeb92174f4050f95.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/tilesets/5_seaport/3_objects/2 fencing/3.png"
-dest_files=["res://.godot/imported/3.png-b67ccc677a731fde2ee7639be89862e3.ctex"]
+source_file="res://assets/sprites/tilesets/5_seaport/3_objects/2_fencing/3.png"
+dest_files=["res://.godot/imported/3.png-1b0761421491e49feeb92174f4050f95.ctex"]
 
 [params]
 

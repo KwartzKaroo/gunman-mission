@@ -46,7 +46,9 @@ var jump_count: int = 0
 
 # Guns
 var equipped_gun: Gun
-
+var _temp_gun: Gun
+var has_second_gun: bool
+var arm_type: String = "1"
 
 # ==============================================================================
 # Node functions
@@ -54,6 +56,8 @@ func _ready() -> void:
 	setup_states()
 	
 	equipped_gun = $FlipNode/Arms/Pistol
+	equipped_gun.disable_detection()
+	has_second_gun = false
 
 
 func _input(event: InputEvent) -> void:
@@ -152,15 +156,68 @@ func get_arm_index() -> int:
 	return 2
 
 
-func update_arms(state: String) -> void:
-	var off = ARM_OFFSETS[1][state][animations.frame]
+func update_arms(state_name: String) -> void:
+	var off = ARM_OFFSETS[equipped_gun.arm_type][state_name][animations.frame]
 	arms.position.x = off[0]
 	arms.position.y = off[1] - 17
 	
+	# Change guns
+	if _temp_gun:
+		pick_gun_up(state_name)
+	if equipped_gun.ammo_depleted() or (Input.is_action_just_pressed("throw_gun") and equipped_gun != default_gun):
+		throw_gun_away(state_name)
+	
 	# Arm index
 	var arm_index := get_arm_index()
-	arms.play("1_" + str(arm_index))
+	arms.play(arm_type + "_" + str(arm_index))
 	
 	# Update gun as well
 	equipped_gun.update(arm_index)
 	equipped_gun.shoot(direction)
+
+
+func pick_gun_up(state_name: String) -> void:
+	# Hide equipped gun first
+	equipped_gun.hide()
+	
+	# Equip the gun
+	if equipped_gun != default_gun:
+		equipped_gun.delete()
+	
+	flip_node.scale.x = 1
+	_temp_gun.reparent(arms)
+	_temp_gun.disable_detection()
+	equipped_gun = _temp_gun
+	_temp_gun = null
+	flip_node.scale.x = direction
+	
+	# Animations and arms
+	if equipped_gun.arm_type == 1:
+		arms.z_index = -1
+		equipped_gun.z_index = 1
+		arm_type = "1"
+	else:
+		arms.z_index = 1
+		equipped_gun.z_index = -1
+		arm_type = "2"
+	
+	animations.play(state_name + arm_type)
+
+
+func throw_gun_away(state_name: String) -> void:
+	equipped_gun.delete()
+	
+	# Back to default
+	equipped_gun = $FlipNode/Arms/Pistol
+	equipped_gun.show()
+	arm_type = "1"
+	arms.z_index = -1
+	equipped_gun.z_index = 1
+	animations.play(state_name + arm_type)
+	
+
+# ==============================================================================
+# Signal functions
+func _on_hit_box_area_entered(area: Area2D) -> void:
+	if area.get_parent() is Gun:
+		_temp_gun = area.get_parent()

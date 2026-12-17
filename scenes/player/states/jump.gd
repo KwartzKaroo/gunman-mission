@@ -5,7 +5,7 @@ extends PlayerState
 
 
 func enter() -> void:
-	animations.play("jump1")
+	animations.play("jump" + player.arm_type)
 	if player.jump_count == 0:
 		player.jump_count = 1
 		player.velocity.y = player.JUMP_FORCE

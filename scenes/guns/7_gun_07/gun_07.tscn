@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://c8gc3pueo0o85"]
+
+[ext_resource type="PackedScene" uid="uid://de2kobua5bp2q" path="res://scenes/guns/0_base_gun/base_gun.tscn" id="1_tx2va"]
+[ext_resource type="Texture2D" uid="uid://h247opivs2c" path="res://assets/sprites/guns/guns/7.png" id="2_sfp6s"]
+
+[node name="Gun07" unique_id=1745744104 instance=ExtResource("1_tx2va")]
+
+[node name="Sprite" parent="." index="0" unique_id=1421655994]
+texture = ExtResource("2_sfp6s")

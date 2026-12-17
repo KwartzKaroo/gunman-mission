@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bd7sm76tecm7i"
-path="res://.godot/imported/8.png-cd51f0ce9f4ad63a710b4896e38e2370.ctex"
+path="res://.godot/imported/8.png-00ac33f1a6be995f850301373f8b9525.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/tilesets/4_green_zone/3_objects/Grass/8.png"
-dest_files=["res://.godot/imported/8.png-cd51f0ce9f4ad63a710b4896e38e2370.ctex"]
+source_file="res://assets/sprites/tilesets/4_green_zone/3_objects/grass/8.png"
+dest_files=["res://.godot/imported/8.png-00ac33f1a6be995f850301373f8b9525.ctex"]
 
 [params]
 

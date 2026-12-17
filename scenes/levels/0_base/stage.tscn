@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://ddrhytuo2wwws"]
+
+[ext_resource type="Script" uid="uid://chg1sey75tfu1" path="res://scenes/levels/0_base/stage.gd" id="1_3myf7"]
+[ext_resource type="PackedScene" uid="uid://djd1oqo4v6l83" path="res://scenes/camera/camera.tscn" id="2_1t2a6"]
+
+[node name="Stage" type="Node2D" unique_id=366431641 node_paths=PackedStringArray("camera", "start_position", "exit_area")]
+script = ExtResource("1_3myf7")
+camera = NodePath("Camera")
+start_position = NodePath("StartPosition")
+exit_area = NodePath("ExitArea")
+
+[node name="Camera" parent="." unique_id=1407808796 instance=ExtResource("2_1t2a6")]
+
+[node name="StartPosition" type="Marker2D" parent="." unique_id=539646520]
+
+[node name="ExitArea" type="Area2D" parent="." unique_id=1114237989]
+z_index = 10
+collision_layer = 0
+collision_mask = 2

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://1km1upba5y5j"
-path="res://.godot/imported/Box2.png-367eae218229b4942baed7ba8d6b4d39.ctex"
+path="res://.godot/imported/Box2.png-9bcba90543a266913bc6a45442d59462.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/tilesets/3_exclusion/3_objects/4 other/Box2.png"
-dest_files=["res://.godot/imported/Box2.png-367eae218229b4942baed7ba8d6b4d39.ctex"]
+source_file="res://assets/sprites/tilesets/3_exclusion/3_objects/other/Box2.png"
+dest_files=["res://.godot/imported/Box2.png-9bcba90543a266913bc6a45442d59462.ctex"]
 
 [params]
 

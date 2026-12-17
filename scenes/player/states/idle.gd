@@ -5,7 +5,7 @@ extends PlayerState
 
 
 func enter() -> void:
-	animations.play("idle1")
+	animations.play("idle" + player.arm_type)
 
 
 func input_update(_event: InputEvent) -> String:

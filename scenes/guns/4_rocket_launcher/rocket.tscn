@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://icjppo1bp2e1"]
+
+[ext_resource type="PackedScene" uid="uid://ckomkaeqqkqdn" path="res://scenes/guns/0_base_gun/base_bullet.tscn" id="1_keeey"]
+[ext_resource type="Texture2D" uid="uid://cbwm60b1ob0os" path="res://assets/sprites/guns/bullets/4.png" id="2_obk1a"]
+[ext_resource type="Script" uid="uid://dqe1ll40cgu62" path="res://scenes/guns/4_rocket_launcher/rocket.gd" id="2_wnskl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_keeey"]
+size = Vector2(16, 4)
+
+[sub_resource type="Gradient" id="Gradient_keeey"]
+offsets = PackedFloat32Array(0.07964602, 0.539823, 0.75663716)
+colors = PackedColorArray(1, 0.05490196, 0, 1, 1, 0.48235294, 0.14117648, 0.85882354, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_keeey"]
+gradient = SubResource("Gradient_keeey")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+
+[sub_resource type="Curve" id="Curve_obk1a"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_obk1a"]
+offsets = PackedFloat32Array(0, 0.4099099, 0.7387387)
+colors = PackedColorArray(1, 0, 0, 1, 0.90588236, 0.49019608, 0, 1, 0, 0, 0, 1)
+
+[node name="Rocket" unique_id=310849184 instance=ExtResource("1_keeey")]
+script = ExtResource("2_wnskl")
+
+[node name="CollisionShape" parent="." index="0" unique_id=1797980388]
+shape = SubResource("RectangleShape2D_keeey")
+
+[node name="Sprite" parent="." index="1" unique_id=846738455]
+texture = ExtResource("2_obk1a")
+
+[node name="OnScreenNotifier" parent="." index="2" unique_id=1429746382]
+rect = Rect2(-69, -2, 80, 4)
+
+[node name="SmokeTrail" type="CPUParticles2D" parent="." index="4" unique_id=660766075]
+position = Vector2(-7, 0)
+amount = 45
+texture = SubResource("GradientTexture2D_keeey")
+lifetime = 0.2
+emission_shape = 1
+emission_sphere_radius = 2.0
+direction = Vector2(-1, 0)
+gravity = Vector2(0, 0)
+scale_amount_min = 0.1
+scale_amount_max = 0.18
+scale_amount_curve = SubResource("Curve_obk1a")
+color_ramp = SubResource("Gradient_obk1a")

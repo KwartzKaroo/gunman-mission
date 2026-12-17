@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dt66cv3nk276p"]
+
+[ext_resource type="PackedScene" uid="uid://nv7q20du4dcq" path="res://scenes/levels/0_base/level.tscn" id="1_84co3"]
+
+[node name="Factory" unique_id=947604850 instance=ExtResource("1_84co3")]
+stages = Array[String](["uid://dvkxplscu6pem", "uid://bajrl8ouepv8g", "uid://c73377qnk85xa", "uid://b8fbl8h3qsr22"])

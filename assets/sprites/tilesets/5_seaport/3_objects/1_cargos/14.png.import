@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cflc0wb8rmnad"
-path="res://.godot/imported/14.png-defb1f329fd07668fbf72337fc0852b7.ctex"
+path="res://.godot/imported/14.png-6c9b2f59ee01681885644f2cfe383279.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/tilesets/5_seaport/3_objects/1 cargos/14.png"
-dest_files=["res://.godot/imported/14.png-defb1f329fd07668fbf72337fc0852b7.ctex"]
+source_file="res://assets/sprites/tilesets/5_seaport/3_objects/1_cargos/14.png"
+dest_files=["res://.godot/imported/14.png-6c9b2f59ee01681885644f2cfe383279.ctex"]
 
 [params]
 

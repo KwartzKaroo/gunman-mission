@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://2f0nogdt8ej7"
-path="res://.godot/imported/3Grab.png-d422cc903e6c95b64802c78199ada09a.ctex"
+path="res://.godot/imported/3Grab.png-b30ceda127be8da7d35af8467e3a9b48.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/tilesets/5_seaport/3_objects/4 overhead crane/3 grab/3Grab.png"
-dest_files=["res://.godot/imported/3Grab.png-d422cc903e6c95b64802c78199ada09a.ctex"]
+source_file="res://assets/sprites/tilesets/5_seaport/3_objects/4_overhead_crane/grab/3Grab.png"
+dest_files=["res://.godot/imported/3Grab.png-b30ceda127be8da7d35af8467e3a9b48.ctex"]
 
 [params]
 

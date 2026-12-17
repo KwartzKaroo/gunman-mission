@@ -570,6 +570,7 @@ animations = [{
 
 [node name="Player" type="CharacterBody2D" unique_id=1523391493]
 z_index = 7
+collision_layer = 2
 script = ExtResource("1_uf5tr")
 
 [node name="NormalCollisionShape" type="CollisionShape2D" parent="." unique_id=1599265773]
@@ -581,6 +582,15 @@ shape = SubResource("RectangleShape2D_2wy34")
 visible = false
 position = Vector2(0, -11)
 shape = SubResource("RectangleShape2D_ioxgp")
+
+[node name="HitBox" type="Area2D" parent="." unique_id=1053630337]
+collision_layer = 4
+collision_mask = 16
+
+[node name="NormalCollisionShape" type="CollisionShape2D" parent="HitBox" unique_id=147954064]
+position = Vector2(0, -15)
+shape = SubResource("RectangleShape2D_2wy34")
+debug_color = Color(0.20231038, 0.6865672, 9.62615e-07, 0.41960785)
 
 [node name="FlipNode" type="Node2D" parent="." unique_id=928426171]
 z_index = 1
@@ -637,3 +647,5 @@ metadata/_custom_type_script = "uid://vjlv2fb1e7pn"
 [node name="PlayerState9" type="Node" parent="States" unique_id=985355519]
 script = ExtResource("20_3j4b4")
 metadata/_custom_type_script = "uid://vjlv2fb1e7pn"
+
+[connection signal="area_entered" from="HitBox" to="." method="_on_hit_box_area_entered"]

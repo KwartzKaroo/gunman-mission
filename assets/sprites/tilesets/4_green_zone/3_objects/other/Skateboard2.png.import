@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cct8dfmxjb0oy"
-path="res://.godot/imported/Skateboard2.png-d08a2e579ccb9ed7a9ed06d2ecde6aeb.ctex"
+path="res://.godot/imported/Skateboard2.png-f2553b06d2fec07d436fc7a7f27399da.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/tilesets/4_green_zone/3_objects/Other/Skateboard2.png"
-dest_files=["res://.godot/imported/Skateboard2.png-d08a2e579ccb9ed7a9ed06d2ecde6aeb.ctex"]
+source_file="res://assets/sprites/tilesets/4_green_zone/3_objects/other/Skateboard2.png"
+dest_files=["res://.godot/imported/Skateboard2.png-f2553b06d2fec07d436fc7a7f27399da.ctex"]
 
 [params]
 

@@ -1,3 +1,27 @@
 [gd_scene format=3 uid="uid://dmbclj8eo011s"]
 
+[ext_resource type="Script" uid="uid://vs4j8wor4g36" path="res://autoloads/visuals.gd" id="1_gwncf"]
+
+[sub_resource type="Gradient" id="Gradient_gwncf"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0.90588236, 0.654902, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_plt8s"]
+gradient = SubResource("Gradient_gwncf")
+width = 576
+height = 320
+
 [node name="Visuals" type="CanvasLayer" unique_id=2035739289]
+script = ExtResource("1_gwncf")
+
+[node name="ScreenFlash" type="PointLight2D" parent="." unique_id=1214615099]
+enabled = false
+energy = 0.3
+texture = SubResource("GradientTexture2D_plt8s")
+offset = Vector2(288, 160)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1218651220]
+visible = false
+modulate = Color(0.8862745, 0.8156863, 0.09803922, 0.22745098)
+offset_right = 576.0
+offset_bottom = 320.0

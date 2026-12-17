@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://cag5acl2bxpd4"]
+
+[ext_resource type="Texture2D" uid="uid://blmohoocxacxu" path="res://assets/sprites/tilesets/1_factory/4_animated_objects/Saw.png" id="1_1er4v"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s613o"]
+atlas = ExtResource("1_1er4v")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8g2ok"]
+atlas = ExtResource("1_1er4v")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w0gfl"]
+atlas = ExtResource("1_1er4v")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8lnux"]
+atlas = ExtResource("1_1er4v")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hxf0f"]
+atlas = ExtResource("1_1er4v")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_80nrv"]
+atlas = ExtResource("1_1er4v")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_plt8s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s613o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8g2ok")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w0gfl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8lnux")
+}],
+"loop": 1,
+"name": &"cycle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hxf0f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_80nrv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s613o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8g2ok")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w0gfl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8lnux")
+}],
+"loop": 1,
+"name": &"start",
+"speed": 5.0
+}]
+
+[node name="Saw" type="Node2D" unique_id=1884203539]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1104617354]
+sprite_frames = SubResource("SpriteFrames_plt8s")
+animation = &"cycle"
+frame_progress = 0.23331171

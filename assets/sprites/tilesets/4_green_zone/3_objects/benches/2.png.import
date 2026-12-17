@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bs4nvebdprken"
-path="res://.godot/imported/2.png-a42784f2be79e0f461443aa215b301a9.ctex"
+path="res://.godot/imported/2.png-990728fbfa272f870df25e1bacd1ee8b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/tilesets/4_green_zone/3_objects/Benches/2.png"
-dest_files=["res://.godot/imported/2.png-a42784f2be79e0f461443aa215b301a9.ctex"]
+source_file="res://assets/sprites/tilesets/4_green_zone/3_objects/benches/2.png"
+dest_files=["res://.godot/imported/2.png-990728fbfa272f870df25e1bacd1ee8b.ctex"]
 
 [params]
 

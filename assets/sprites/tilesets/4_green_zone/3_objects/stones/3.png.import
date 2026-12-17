@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ck8bv0v6wwd7o"
-path="res://.godot/imported/3.png-e923af4a00b7cf3e8a86d8a0b1a93311.ctex"
+path="res://.godot/imported/3.png-a4974a3973c73bfa2b9d9d13b1987a9b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/tilesets/4_green_zone/3_objects/Stones/3.png"
-dest_files=["res://.godot/imported/3.png-e923af4a00b7cf3e8a86d8a0b1a93311.ctex"]
+source_file="res://assets/sprites/tilesets/4_green_zone/3_objects/stones/3.png"
+dest_files=["res://.godot/imported/3.png-a4974a3973c73bfa2b9d9d13b1987a9b.ctex"]
 
 [params]
 

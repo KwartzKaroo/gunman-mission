@@ -3,23 +3,26 @@
 [ext_resource type="Script" uid="uid://dpjvcmy7b7b4n" path="res://scripts/gun.gd" id="1_ypvcy"]
 [ext_resource type="Script" uid="uid://bj21wgnblqkyl" path="res://scripts/gun_offset.gd" id="2_ynh7u"]
 
-[sub_resource type="Resource" id="Resource_g6c33"]
+[sub_resource type="Resource" id="Resource_ytngg"]
 script = ExtResource("2_ynh7u")
 metadata/_custom_type_script = "uid://bj21wgnblqkyl"
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_plt8s"]
 
 [node name="BaseGun" type="Node2D" unique_id=1745744104 node_paths=PackedStringArray("sprite", "detection_area", "muzzle_marker")]
+z_index = 4
 script = ExtResource("1_ypvcy")
 sprite = NodePath("Sprite")
 detection_area = NodePath("DetectionArea")
 muzzle_marker = NodePath("MuzzleMarker")
-gun_offsets = SubResource("Resource_g6c33")
+gun_offsets = SubResource("Resource_ytngg")
 metadata/_custom_type_script = "uid://dpjvcmy7b7b4n"
 
 [node name="Sprite" type="Sprite2D" parent="." unique_id=1421655994]
 
 [node name="DetectionArea" type="Area2D" parent="." unique_id=442305672]
+collision_layer = 16
+collision_mask = 2
 
 [node name="CollisionShape" type="CollisionShape2D" parent="DetectionArea" unique_id=2023118269]
 shape = SubResource("RectangleShape2D_plt8s")

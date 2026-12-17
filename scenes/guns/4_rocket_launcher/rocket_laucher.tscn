@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bkwhibncgeo5n"]
+
+[ext_resource type="PackedScene" uid="uid://de2kobua5bp2q" path="res://scenes/guns/0_base_gun/base_gun.tscn" id="1_m3urp"]
+[ext_resource type="PackedScene" uid="uid://icjppo1bp2e1" path="res://scenes/guns/4_rocket_launcher/rocket.tscn" id="2_667qi"]
+[ext_resource type="Texture2D" uid="uid://dv2gqohtnncnq" path="res://assets/sprites/guns/guns/4.png" id="2_bimp1"]
+[ext_resource type="Script" uid="uid://dv0iaarcy1kln" path="res://scenes/guns/4_rocket_launcher/rocket_laucher.gd" id="2_nx54o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_667qi"]
+size = Vector2(46, 22)
+
+[node name="RocketLaucher" unique_id=1745744104 instance=ExtResource("1_m3urp")]
+script = ExtResource("2_nx54o")
+arm_type = 2
+damage = 10
+speed = 240
+fire_rate = 200
+knockback = 250
+bullet_scene = ExtResource("2_667qi")
+pool_size = 5
+
+[node name="Sprite" parent="." index="0" unique_id=1421655994]
+texture = ExtResource("2_bimp1")
+
+[node name="CollisionShape" parent="DetectionArea" parent_id_path=PackedInt32Array(442305672) index="0" unique_id=2023118269]
+shape = SubResource("RectangleShape2D_667qi")
+
+[node name="MuzzleMarker" parent="." index="2" unique_id=2393582]
+position = Vector2(19, -1)
+gizmo_extents = 5.0

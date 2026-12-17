@@ -7,7 +7,7 @@ extends PlayerState
 
 
 func enter() -> void:
-	animations.play("crouch1")
+	animations.play("crouch" + player.arm_type)
 	normal_collision_shape.disabled = true
 	crouch_collision_shape.disabled = false
 

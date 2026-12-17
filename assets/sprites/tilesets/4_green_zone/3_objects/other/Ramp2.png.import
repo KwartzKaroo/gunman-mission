@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dchg43uxn2b4g"
-path="res://.godot/imported/Ramp2.png-0c06dbd9261fa2c56b75e0e0a0ecaa1f.ctex"
+path="res://.godot/imported/Ramp2.png-7e451dc9a43f59e7b5f088fbfae122b3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/tilesets/4_green_zone/3_objects/Other/Ramp2.png"
-dest_files=["res://.godot/imported/Ramp2.png-0c06dbd9261fa2c56b75e0e0a0ecaa1f.ctex"]
+source_file="res://assets/sprites/tilesets/4_green_zone/3_objects/other/Ramp2.png"
+dest_files=["res://.godot/imported/Ramp2.png-7e451dc9a43f59e7b5f088fbfae122b3.ctex"]
 
 [params]
 

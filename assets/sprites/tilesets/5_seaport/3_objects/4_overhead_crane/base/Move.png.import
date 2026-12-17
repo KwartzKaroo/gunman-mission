@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bupus1mukuu0p"
-path="res://.godot/imported/Move.png-c0d3bffaa8fd2dd1748cd790580bee7a.ctex"
+path="res://.godot/imported/Move.png-52fa29370a1bdb5d0e1c53a0245bd5e8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/tilesets/5_seaport/3_objects/4 overhead crane/1 base/Move.png"
-dest_files=["res://.godot/imported/Move.png-c0d3bffaa8fd2dd1748cd790580bee7a.ctex"]
+source_file="res://assets/sprites/tilesets/5_seaport/3_objects/4_overhead_crane/base/Move.png"
+dest_files=["res://.godot/imported/Move.png-52fa29370a1bdb5d0e1c53a0245bd5e8.ctex"]
 
 [params]
 

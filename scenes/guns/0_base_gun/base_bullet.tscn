@@ -4,11 +4,12 @@
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_vlx58"]
 
-[node name="BaseBullet" type="Area2D" unique_id=310849184 node_paths=PackedStringArray("collision_shape", "on_screen_notifier")]
+[node name="BaseBullet" type="Area2D" unique_id=310849184 node_paths=PackedStringArray("on_screen_notifier", "impact_marker")]
+z_index = 5
 collision_layer = 32
 script = ExtResource("1_rbnj6")
-collision_shape = NodePath("CollisionShape")
 on_screen_notifier = NodePath("OnScreenNotifier")
+impact_marker = NodePath("ImpactMarker")
 metadata/_custom_type_script = "uid://cejtgm71pga8p"
 
 [node name="CollisionShape" type="CollisionShape2D" parent="." unique_id=1797980388]
@@ -17,3 +18,5 @@ shape = SubResource("RectangleShape2D_vlx58")
 [node name="Sprite" type="Sprite2D" parent="." unique_id=846738455]
 
 [node name="OnScreenNotifier" type="VisibleOnScreenNotifier2D" parent="." unique_id=1429746382]
+
+[node name="ImpactMarker" type="Marker2D" parent="." unique_id=705153422]

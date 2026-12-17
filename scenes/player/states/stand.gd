@@ -7,7 +7,7 @@ extends PlayerState
 
 
 func enter() -> void:
-	animations.play_backwards("crouch1")
+	animations.play_backwards("crouch" + player.arm_type)
 	await animations.animation_finished
 	player.change_state("Idle")
 

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://lyigi5lens7f"]
+
+[ext_resource type="PackedScene" uid="uid://ckomkaeqqkqdn" path="res://scenes/guns/0_base_gun/base_bullet.tscn" id="1_55wlk"]
+[ext_resource type="Texture2D" uid="uid://cdd2meef3dqv8" path="res://assets/sprites/guns/bullets/2.png" id="2_xg24u"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5g3uh"]
+size = Vector2(4, 4)
+
+[node name="ShotgunPellet" unique_id=310849184 instance=ExtResource("1_55wlk")]
+
+[node name="CollisionShape" parent="." index="0" unique_id=1797980388]
+shape = SubResource("RectangleShape2D_5g3uh")
+
+[node name="Sprite" parent="." index="1" unique_id=846738455]
+texture = ExtResource("2_xg24u")
+
+[node name="OnScreenNotifier" parent="." index="2" unique_id=1429746382]
+rect = Rect2(-2, -2, 4, 4)

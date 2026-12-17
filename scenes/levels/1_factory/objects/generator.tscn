@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://b3m08xtgar5ta"]
+
+[ext_resource type="Texture2D" uid="uid://bxv2mtiggwwp2" path="res://assets/sprites/tilesets/1_factory/4_animated_objects/Generator.png" id="1_t7ig5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u27sh"]
+atlas = ExtResource("1_t7ig5")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bqe78"]
+atlas = ExtResource("1_t7ig5")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s5wnl"]
+atlas = ExtResource("1_t7ig5")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ulo4f"]
+atlas = ExtResource("1_t7ig5")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8bveh"]
+atlas = ExtResource("1_t7ig5")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_erb50"]
+atlas = ExtResource("1_t7ig5")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2b0fi"]
+atlas = ExtResource("1_t7ig5")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_at2wq"]
+atlas = ExtResource("1_t7ig5")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_plt8s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u27sh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bqe78")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s5wnl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ulo4f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8bveh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_erb50")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2b0fi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_at2wq")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Generator" type="AnimatedSprite2D" unique_id=1181617777]
+sprite_frames = SubResource("SpriteFrames_plt8s")
+offset = Vector2(0, -31)

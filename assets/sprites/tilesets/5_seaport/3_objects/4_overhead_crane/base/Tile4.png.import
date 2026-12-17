@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://derosjdcdr8gl"
-path="res://.godot/imported/Tile4.png-c634b9893d947e0141ba24fc6638805c.ctex"
+path="res://.godot/imported/Tile4.png-ac58dd8813a2895de8074dd475e46bdc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/tilesets/5_seaport/3_objects/4 overhead crane/1 base/Tile4.png"
-dest_files=["res://.godot/imported/Tile4.png-c634b9893d947e0141ba24fc6638805c.ctex"]
+source_file="res://assets/sprites/tilesets/5_seaport/3_objects/4_overhead_crane/base/Tile4.png"
+dest_files=["res://.godot/imported/Tile4.png-ac58dd8813a2895de8074dd475e46bdc.ctex"]
 
 [params]
 

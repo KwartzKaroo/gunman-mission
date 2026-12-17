@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ck7vc7k3mghnl"
-path="res://.godot/imported/3.png-00a460c5257b22c95d42e89a6fa082c9.ctex"
+path="res://.godot/imported/3.png-4c8e37f9c835665e6e30bd2169ca704c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/tilesets/3_exclusion/3_objects/2 trees/3.png"
-dest_files=["res://.godot/imported/3.png-00a460c5257b22c95d42e89a6fa082c9.ctex"]
+source_file="res://assets/sprites/tilesets/3_exclusion/3_objects/trees/3.png"
+dest_files=["res://.godot/imported/3.png-4c8e37f9c835665e6e30bd2169ca704c.ctex"]
 
 [params]
 

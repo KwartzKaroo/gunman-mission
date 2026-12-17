@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://pkftox4vvbne"
-path="res://.godot/imported/Garbage_Can2.png-110c9fd88af0b4f3451045398d364a80.ctex"
+path="res://.godot/imported/Garbage_Can2.png-243cf0a11720881c94626180034ce49c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/tilesets/4_green_zone/3_objects/Other/Garbage_Can2.png"
-dest_files=["res://.godot/imported/Garbage_Can2.png-110c9fd88af0b4f3451045398d364a80.ctex"]
+source_file="res://assets/sprites/tilesets/4_green_zone/3_objects/other/Garbage_Can2.png"
+dest_files=["res://.godot/imported/Garbage_Can2.png-243cf0a11720881c94626180034ce49c.ctex"]
 
 [params]
 

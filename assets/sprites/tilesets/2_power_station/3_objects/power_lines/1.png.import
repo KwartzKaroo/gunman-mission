@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dur66elfl8yio"
-path="res://.godot/imported/1.png-249ccf0d91b96c5053403f5ad2b71251.ctex"
+path="res://.godot/imported/1.png-a43efad065dafdd465071282c19d7ca0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/tilesets/2_power_station/3_objects/power lines/1.png"
-dest_files=["res://.godot/imported/1.png-249ccf0d91b96c5053403f5ad2b71251.ctex"]
+source_file="res://assets/sprites/tilesets/2_power_station/3_objects/power_lines/1.png"
+dest_files=["res://.godot/imported/1.png-a43efad065dafdd465071282c19d7ca0.ctex"]
 
 [params]
 
